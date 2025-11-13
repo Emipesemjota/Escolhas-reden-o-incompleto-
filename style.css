@@ -1,0 +1,16 @@
+body {
+    background-color: red;
+    color: white;
+    font-family: font-family: "Bebas Neue", sans-serif;
+    display: flex;
+    justify-content: center;
+    aligin-items: center;
+    height: 720px;
+    margin: 0;
+
+}
+ button {
+    background-color: darkred;
+    color: white;
+    font-family:   font-family: "Bebas Neue", sans-serif;
+ }
